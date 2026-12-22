@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+
+
+/* បំប្លែង OpenStreetMap ទៅជា Dark Mode ដោយប្រើ CSS Filter */
+.dark-map .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
+
+/* ធ្វើឱ្យ background នៃ map ជាពណ៌ខ្មៅ */
+.leaflet-container {
+  background: #000 !important;
+}
+
+/* កែ Popup ឱ្យស៊ី Dark Theme */
+.leaflet-popup-content-wrapper {
+  background: #18181b;
+  color: #fafafa;
+  border-radius: 0.75rem;
+}
+.leaflet-popup-tip {
+  background: #18181b;
+}
